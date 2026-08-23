@@ -11,4 +11,9 @@ if [[ "$(uname)" == "Darwin" ]]; then
     sh macos/set-defaults.sh
 fi
 
+if [[ "$(uname)" == "Linux" ]]; then
+    echo "🐧Linux detected, applying settings..."
+    sh ubuntu/gsettings.sh
+fi
+
 echo "🚀 All installed!"
